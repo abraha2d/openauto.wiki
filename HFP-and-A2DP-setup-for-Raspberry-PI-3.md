@@ -1,7 +1,7 @@
 ### Hands-free profile setup
 [Here](https://scribles.net/enabling-hands-free-profile-on-raspberry-pi-raspbian-stretch-by-using-pulseaudio/) is great tutorial how to setup OFono on the Raspberry PI 3.
 
-### Enable webrtc echo cancel
+### Enable webrtc echo cancellation
 1. Edit /etc/pulse/default.pa
 
 > $ sudo nano /etc/pulse/default.pa
