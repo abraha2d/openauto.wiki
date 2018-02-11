@@ -1,6 +1,6 @@
 ### Software requirements
 1. Raspbian stretch
-1. 256MB of GPU memory (configure Memory split using raspi-config).
+1. 256MB of GPU memory (configure Memory split via raspi-config).
 
 ### Hardware requirements
 1. USB Sound card with microphone output
