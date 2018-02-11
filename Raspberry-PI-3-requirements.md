@@ -1,7 +1,8 @@
-### It is mandatory to increase GPU memory to 256MB (Memory split in raspi-config).
+### Software requirements
+1. Raspbian stretch
+1. 256MB of GPU memory (configure Memory split using raspi-config).
 
-### In order to use all features of OpenAuto on Raspberry PI 3 you need below hardware:
-
+### Hardware requirements
 1. USB Sound card with microphone output
 2. Microphone
 3. Bluetooth 4.0 USB dongle
