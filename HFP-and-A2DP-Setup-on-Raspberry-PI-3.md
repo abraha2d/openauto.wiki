@@ -9,9 +9,15 @@
 2. At the end of file paste this code
 
 `### Echo cancel and noise reduction`
+
 `.ifexists module-echo-cancel.so`
+
 `load-module module-echo-cancel aec_method=webrtc aec_args="mobile=1 digital_gain_control=1 analog_gain_control=0 comfort_noise=0 no$`
+
 `set-default-source ec_out`
+
 `set-default-sink ec_ref`
+
 `.endif`
+
 
