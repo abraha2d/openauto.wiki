@@ -1,6 +1,6 @@
 ### Prerequisites
 * aasdk [see aasdk build instructions](https://github.com/f1xpl/aasdk/wiki/Build-instructions)
-* Qt libraries (multimedia, bluetoth, connectivity)
+* Qt libraries (multimedia, bluetooth, connectivity)
 * C++ compiler with support of C++14 standard
 
 ### Raspberry PI 3 (stretch)
