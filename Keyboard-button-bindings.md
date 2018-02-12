@@ -1,5 +1,3 @@
-### Keyboard bindings map:
-
 * Enter -> [Enter]
 * Left -> [Left]
 * Right -> [Right]
