@@ -6,7 +6,7 @@
 
 > $ sudo nano /etc/pulse/default.pa
 
-2. At the end of file paste this code
+2. At the end of file paste below code
 
 `### Echo cancel and noise reduction`
 
