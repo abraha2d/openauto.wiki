@@ -1,6 +1,6 @@
-If you enabled buttons input in OpenAuto settings, you can use keyboard to control AndroidAuto.
+## If you enabled buttons input in OpenAuto settings, you can use keyboard to control AndroidAuto.
 
-Keyboard bindigs map:
+### Keyboard bindigs map:
 
 * Enter -> [Enter]
 * Left -> [Left]
