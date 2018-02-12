@@ -1,6 +1,6 @@
 In order to use OpenAuto with Linux-based OS (e.g. Raspbian) with udev, you must create a rule to allow communication with USB devices in R/W mode. The simplest rule can look like below one:
 
-> SUBSYSTEM=="usb", ATTR{idVendor}=="*", ATTR{idProduct}=="*", MODE="0660", GROUP="plugdev"
+> SUBSYSTEM=="usb", ATTR{idVendor}=="\*", ATTR{idProduct}=="\*", MODE="0660", GROUP="plugdev"
 
 In order to add this rule to udev, do:
 
