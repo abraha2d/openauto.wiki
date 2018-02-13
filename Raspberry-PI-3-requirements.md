@@ -3,7 +3,7 @@
 1. 256MB of GPU memory (configure Memory split via raspi-config).
 
 ### Hardware requirements
-1. USB Sound card with microphone output
+1. USB Sound card with microphone input
 2. Microphone
 3. Bluetooth 4.0 USB dongle
 4. Official Raspberry PI 7' touchscreen
