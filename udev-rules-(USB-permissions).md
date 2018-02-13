@@ -12,4 +12,4 @@ In order to add this rule to udev, do:
 
 then paste above rule, save the file and reboot your device.
 
-### Please notice that above rule allows to open any USB in R/W mode by any app installed on the system. Consider it as insecure and create your own secure rules.
+### Please notice that above rule allows to open any USB device in R/W mode by any app installed on the system. Consider it as insecure and create your own secure rules.
