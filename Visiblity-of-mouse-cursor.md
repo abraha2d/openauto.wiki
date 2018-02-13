@@ -1,4 +1,4 @@
-By default, visibility of mouse cursor on Raspberry PI 3 is disabled. There is no configuration yet to enable or disable cursor visiblity.
+By default, visibility of mouse cursor on Raspberry PI 3 is disabled. There is no configuration yet to enable or disable cursor visibility.
 
 In order to make cursor visible you must edit the code:
 
