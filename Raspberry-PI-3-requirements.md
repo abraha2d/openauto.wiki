@@ -6,5 +6,4 @@
 1. USB Sound card with microphone input
 2. Microphone
 3. Bluetooth 4.0 USB dongle
-4. Official Raspberry PI 7' touchscreen
-5. Official Raspberry PI power supply
+4. Official Raspberry PI power supply
