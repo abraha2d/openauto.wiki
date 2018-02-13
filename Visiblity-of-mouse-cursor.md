@@ -6,7 +6,7 @@ In order to make cursor visible you must edit the code:
 
 > qApplication.setOverrideCursor(Qt::BlankCursor);
 
-2. Change the line to
+2. Change the line to:
 > //qApplication.setOverrideCursor(Qt::BlankCursor);
 
 3. Trigger openauto build
