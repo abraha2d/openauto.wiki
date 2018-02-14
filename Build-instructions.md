@@ -5,7 +5,7 @@
 
 ### Raspberry PI 3 (stretch)
 1. Install needed software
-> $ sudo apt-get install -y libqt5multimedia5 libqt5multimedia5-plugins libqt5multimediawidgets5 qtmultimedia5-dev libqt5bluetooth5 libqt5bluetooth5-bin qtconnectivity5-dev
+> $ sudo apt-get install -y libqt5multimedia5 libqt5multimedia5-plugins libqt5multimediawidgets5 qtmultimedia5-dev libqt5bluetooth5 libqt5bluetooth5-bin qtconnectivity5-dev pulseaudio
 
 2. Build ilclient from Raspberry PI 3 firmware
 > $ cd /opt/vc/src/hello_pi/libs/ilclient
