@@ -10,6 +10,4 @@ Add/override below lines in **/etc/pulse/daemon.conf**
 
 > flat-volumes = no
 
-> realtime-scheduling = no
-
 After config changes you must restart your pulseaudio instance. You can do it using **pulseaudio -k** command on by restarting your device.
