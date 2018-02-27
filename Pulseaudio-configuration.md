@@ -1,4 +1,4 @@
-AndroidAuto's audio packets are delivered in very small chunks. Due this configuration adjustment of PulseAudio might be needed to avoid audio stuttering.
+AndroidAuto's audio packets are delivered in very small chunks. Due this configuration adjustment of PulseAudio might be needed to avoid audio glitches.
 
 Add/override below lines in **/etc/pulse/daemon.conf**
 
