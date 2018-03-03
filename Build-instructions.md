@@ -15,16 +15,16 @@
 3. Clone openauto repository
 > $ git clone -b master https://github.com/f1xpl/openauto.git
 
-3. Create openauto_build directory at the same level as openauto dir
+4. Create openauto_build directory at the same level as openauto dir
 > $ mkdir openauto_build
 
 > $ cd openauto_build
 
-4. Generate cmake files
+5. Generate cmake files
 
 **Note: You must replace paths according to your aasdk location.**
 
 > $ cmake -DCMAKE_BUILD_TYPE=Release -DRPI3_BUILD=TRUE -DAASDK_INCLUDE_DIRS="/path/to/aasdk/include" -DAASDK_LIBRARIES="/path/to/aasdk/lib/libaasdk.so" -DAASDK_PROTO_INCLUDE_DIRS="/path/to/aasdk_build" -DAASDK_PROTO_LIBRARIES="/path/to/aasdk/lib/libaasdk_proto.a" ../openauto
 
-5. Build openauto
+6. Build openauto
 > $ make
