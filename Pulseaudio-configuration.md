@@ -6,7 +6,7 @@ Add/override below lines in **/etc/pulse/daemon.conf**
 
 > default-fragment-size-msec = 2
 
-Add **tsched=0** on the line of 'load-module module-udev-detect'
+In **/etc/pulse/default.pa** add **tsched=0** on the line of 'load-module module-udev-detect'
 
 > load-module module-udev-detect tsched=0
 
