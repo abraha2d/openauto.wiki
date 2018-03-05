@@ -2,9 +2,9 @@ AndroidAuto's audio packets are delivered in very small chunks. Due this configu
 
 Add/override below lines in **/etc/pulse/daemon.conf**
 
-> default-fragments = 5
+> default-fragments = 8
 
-> default-fragment-size-msec = 2
+> default-fragment-size-msec = 5
 
 In **/etc/pulse/default.pa** add **tsched=0** on the line of 'load-module module-udev-detect'
 
