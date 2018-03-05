@@ -10,4 +10,4 @@ In **/etc/pulse/default.pa** add **tsched=0** on the line of 'load-module module
 
 > load-module module-udev-detect tsched=0
 
-After config changes you must restart your pulseaudio instance. You can do it using **pulseaudio -k** command.
+After config changes you must restart your pulseaudio instance. You can do it by execution of **pulseaudio -k** command.
