@@ -26,7 +26,7 @@
 
 **Note: You must replace paths according to your aasdk location.**
 
-> $ cmake -DCMAKE_BUILD_TYPE=Release -DRPI3_BUILD=TRUE -DAASDK_INCLUDE_DIRS="/path/to/aasdk/include" -DAASDK_LIBRARIES="/path/to/aasdk/lib/libaasdk.so" -DAASDK_PROTO_INCLUDE_DIRS="/path/to/aasdk_build" -DAASDK_PROTO_LIBRARIES="/path/to/aasdk/lib/libaasdk_proto.a" ../openauto
+> $ cmake -DCMAKE_BUILD_TYPE=Release -DRPI3_BUILD=TRUE -DAASDK_INCLUDE_DIRS="/home/pi/aasdk/include" -DAASDK_LIBRARIES="/home/pi/aasdk/lib/libaasdk.so" -DAASDK_PROTO_INCLUDE_DIRS="/home/pi/aasdk_build" -DAASDK_PROTO_LIBRARIES="/home/pi/aasdk/lib/libaasdk_proto.a" ../openauto
 
 6. Build openauto
 > $ make
