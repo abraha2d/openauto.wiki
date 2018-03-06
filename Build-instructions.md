@@ -13,6 +13,7 @@
 > $ make
 
 3. Clone openauto repository
+> cd
 > $ git clone -b master https://github.com/f1xpl/openauto.git
 
 4. Create openauto_build directory at the same level as openauto dir
