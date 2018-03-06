@@ -24,7 +24,7 @@
 
 5. Generate cmake files
 
-**Note: You must replace paths according to your aasdk location.**
+**Note: If needed, adjust paths to your aasdk and aasdk_build directories.**
 
 > $ cmake -DCMAKE_BUILD_TYPE=Release -DRPI3_BUILD=TRUE -DAASDK_INCLUDE_DIRS="/home/pi/aasdk/include" -DAASDK_LIBRARIES="/home/pi/aasdk/lib/libaasdk.so" -DAASDK_PROTO_INCLUDE_DIRS="/home/pi/aasdk_build" -DAASDK_PROTO_LIBRARIES="/home/pi/aasdk/lib/libaasdk_proto.a" ../openauto
 
