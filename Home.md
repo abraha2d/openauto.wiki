@@ -1,5 +1,7 @@
 Welcome to the openauto wiki!
 
+## Articles
+
 1. [Raspberry PI requirements](https://github.com/f1xpl/openauto/wiki/Raspberry-PI-3-requirements)
 2. [Build instructions](https://github.com/f1xpl/openauto/wiki/Build-instructions)
 3. [USB Permissions](https://github.com/f1xpl/openauto/wiki/udev-rules-(USB-permissions))
@@ -7,3 +9,7 @@ Welcome to the openauto wiki!
 5. [Autorun](https://github.com/f1xpl/openauto/wiki/Add-OpenAuto-to-autorun)
 6. [Keyboard button bindings](https://github.com/f1xpl/openauto/wiki/Keyboard-button-bindings)
 7. [HFP and A2DP for Raspberry PI 3](https://github.com/f1xpl/openauto/wiki/HFP-and-A2DP-setup-for-Raspberry-PI-3)
+
+## Others
+
+[Arch Linux build scripts](https://github.com/f1xpl/openauto/issues/19)
