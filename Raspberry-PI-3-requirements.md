@@ -1,6 +1,7 @@
 ### Software requirements
 1. Raspbian Stretch Desktop
-1. 256MB of GPU memory (configure Memory split via raspi-config).
+2. 256MB of GPU memory (configure Memory split via raspi-config).
+3. At least 8GB SD card.
 
 ### Hardware requirements
 1. USB Sound card with microphone input + microphone (if you want to use voice commands)
