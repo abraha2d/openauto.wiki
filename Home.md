@@ -9,6 +9,7 @@ Welcome to the openauto wiki!
 5. [Autorun](https://github.com/f1xpl/openauto/wiki/Add-OpenAuto-to-autorun)
 6. [Keyboard button bindings](https://github.com/f1xpl/openauto/wiki/Keyboard-button-bindings)
 7. [HFP and A2DP for Raspberry PI 3](https://github.com/f1xpl/openauto/wiki/HFP-and-A2DP-setup-for-Raspberry-PI-3)
+8. [Enable visibility of mouse pointer for Raspbbery PI](https://github.com/f1xpl/openauto/wiki/Enable-visibility-of-mouse-pointer-for-Raspberry-PI-3)
 
 ## Others
 
