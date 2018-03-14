@@ -1,4 +1,4 @@
-If you do not have touchscreen yet and want to test OpenAuto with your TV or any other display without touch capabilities, visibility of mouse pointer will useful indeed.
+If you do not have touchscreen yet and want to test OpenAuto with your TV or any other display without touch capabilities, visibility of mouse pointer will be useful indeed.
 
 In order to make mouse pointer visible you must do:
 
