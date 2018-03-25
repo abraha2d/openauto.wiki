@@ -7,7 +7,7 @@
 1. Build aasdk [(see aasdk build instructions)](https://github.com/f1xpl/aasdk/wiki/Build-instructions)
 
 2. Install needed software
-> $ sudo apt-get install -y libqt5multimedia5 libqt5multimedia5-plugins libqt5multimediawidgets5 qtmultimedia5-dev libqt5bluetooth5 libqt5bluetooth5-bin qtconnectivity5-dev pulseaudio
+> $ sudo apt-get install -y libqt5multimedia5 libqt5multimedia5-plugins libqt5multimediawidgets5 qtmultimedia5-dev libqt5bluetooth5 libqt5bluetooth5-bin qtconnectivity5-dev pulseaudio librtaudio-dev librtaudio5a
 
 3. Build ilclient from Raspberry PI 3 firmware
 > $ cd /opt/vc/src/hello_pi/libs/ilclient
