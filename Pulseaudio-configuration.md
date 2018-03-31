@@ -4,8 +4,6 @@ Add/override below lines in **/etc/pulse/daemon.conf**
 
 > resample-method =  ffmpeg
 
-> enable-lfe-remixing = no
-
 > default-sample-format = s16le
 
 > default-sample-rate = 48000
