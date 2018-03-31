@@ -2,7 +2,7 @@ AndroidAuto's audio packets are delivered in very small chunks. Due this adjustm
 
 Add/override below lines in **/etc/pulse/daemon.conf**
 
-> resample-method =  trivial
+> resample-method =  ffmpeg
 
 > enable-lfe-remixing = no
 
