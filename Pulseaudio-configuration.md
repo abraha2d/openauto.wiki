@@ -4,15 +4,6 @@ Add/override below lines in **/etc/pulse/daemon.conf**
 
 > resample-method =  ffmpeg
 
-> default-sample-format = s16le
-
-> default-sample-rate = 48000
-
-> alternate-sample-rate = 44100
-
-> default-sample-channels = 2
-
-
 In **/etc/pulse/default.pa** add **tsched=0** on the line of 'load-module module-udev-detect'
 
 > load-module module-udev-detect tsched=0
