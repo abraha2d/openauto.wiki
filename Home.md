@@ -2,6 +2,7 @@ Welcome to the openauto wiki!
 
 ## Articles
 
+1. [Raspberry PI car power supply with ignition state detection](https://github.com/f1xpl/openauto/wiki/Car-power-supply-with-ignition-state-detection)
 1. [Raspberry PI requirements](https://github.com/f1xpl/openauto/wiki/Raspberry-PI-3-requirements)
 2. [Build instructions](https://github.com/f1xpl/openauto/wiki/Build-instructions)
 3. [USB Permissions](https://github.com/f1xpl/openauto/wiki/udev-rules-(USB-permissions))
