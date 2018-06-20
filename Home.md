@@ -17,4 +17,5 @@ Welcome to the openauto wiki!
 ## Others
 
 [Arch Linux build scripts](https://github.com/f1xpl/openauto/issues/19)
+
 [Gentoo ebuild](https://github.com/f1xpl/openauto/issues/99)
