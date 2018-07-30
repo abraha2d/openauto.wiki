@@ -12,7 +12,7 @@
 
 `.ifexists module-echo-cancel.so`
 
-`load-module module-echo-cancel aec_method=webrtc aec_args="mobile=1 digital_gain_control=1 analog_gain_control=0 comfort_noise=0 noise_suppression=1 routing_mode=loud-speakerphone" source_name=echoCancel_source sink_name=echoCancel_sink`
+`load-module module-echo-cancel aec_method=webrtc aec_args="mobile=1 analog_gain_control=0 digital_gain_control=1 comfort_noise=0 noise_suppression=1 voice_detection=0 routing_mode=loud-speakerphone" source_name=echoCancel_source sink_name=echoCancel_sink`
 
 `set-default-source echoCancel_source`
 
