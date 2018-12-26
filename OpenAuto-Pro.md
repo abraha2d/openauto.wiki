@@ -2,7 +2,7 @@ OpenAuto Pro is extended version of OpenAuto open source project. Pro version pr
 
 ![OpenAuto Pro](https://bluewavestudio.io/images/advportfolio/imagecache/fc4bee980cef56c3f53386faa234eb80.png)
 
-OpenAuto Pro is distributed as an SD Card image so you do not need to compile anything (just Flash&Go). For more details see [project page](https://bluewavestudio.io/index.php/our-products/2-openauto-pro) and [demo video](https://www.youtube.com/watch?v=9sTOMI1qTiA).
+OpenAuto Pro is distributed as a SD Card image so you do not need to compile anything (just Flash&Go). For more details see [project page](https://bluewavestudio.io/index.php/our-products/2-openauto-pro) and [demo video](https://www.youtube.com/watch?v=9sTOMI1qTiA).
 
 Features:
 * Easy installation (just flash SD card image)
